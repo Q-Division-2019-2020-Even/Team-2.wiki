@@ -32,7 +32,7 @@ _**                                    Lucky pig**_
 ![lucky pig](https://p1.pxfuel.com/preview/144/421/123/lucky-pig-figure-luck-lucky-charm-royalty-free-thumbnail.jpg)
 
 ### USES
-The general use of piggy banks is to store loose change in a quaint, decorative manner. Modern piggy banks are not limited to the likeness of pigs, and may come in a range of shapes, sizes and colors. They are most commonly used by temples and churches because they are locked money boxes with a narrow opening to drop cash or coins. The box is opened via a plug underneath it at regular intervals, when the collected money is counted and recorded.
+The general use of piggy banks is to store loose change in a quaint, decorative manner. Modern piggy banks are not limited to the likeness of pigs, and may come in a range of shapes, sizes and colors. They are most commonly used by temples and churches because they are locked money boxes with a narrow opening to drop cash or coins. The box is opened via a plug underneath it at regular intervals, when the collected money is counted and recorded. 
 
 ## **Currency-counting machine**
 A currency-counting machine is a machine that counts money—either stacks of banknotes or loose collections of coins. Counters may be purely mechanical or use electronic components. The machines typically provide a total count of all money, or count off specific batch sizes for wrapping and storage.
