@@ -9,13 +9,14 @@
 1) https://www.youtube.com/watch?v=XAh2Cb9sO1o
 2) https://www.youtube.com/watch?v=xdyKdDwyG_k
 
-### DIY projects
+### DIY projects (link)
 1) https://www.youtube.com/watch?v=wedW3inIizQ
 2) https://www.youtube.com/watch?v=LMLkUlKxXMM
 3) https://www.youtube.com/watch?v=1Qx3z6Kf2Nk
 4) https://www.instructables.com/id/How-to-Make-Arduino-Piggy-Bank/
 4) https://www.instructables.com/id/Electronic-Piggy-Bank/
 
+### DIY projects (references)
 
 ### project: 1
  **Components**
@@ -26,8 +27,10 @@
 5) Cardboard Box
 6) Micro Servo
 
-(Reference video: https://www.youtube.com/watch?v=wedW3inIizQ)
+![p1](https://cdn.instructables.com/F3J/8VB3/JUQSWH8C/F3J8VB3JUQSWH8C.LARGE.jpg?auto=webp&frame=1&width=1024&fit=bounds)
 
+(Reference video: https://www.youtube.com/watch?v=wedW3inIizQ; https://www.instructables.com/id/How-to-Make-Arduino-Piggy-Bank/)
+  
 ### project: 2
 **Components**
 1) Mini Breadboard 170 pins
@@ -38,4 +41,6 @@
 6) Jumper Cable M-M
 7) Jumper Cable M-F
 8) Glue Stick
+
+![p](https://www.makershala.com/pluginfile.php/1/local_tested/testedpagecontent/4/Final%20Piggy%20bank.jpg)
 (Reference: https://www.makershala.com/DIY/project/Smart-Piggy-Bank)
