@@ -13,6 +13,10 @@
 |8|How to want to safeguard your money in machine ?|Through a manual lock and key|**Objective**|
 |9|Do you want provision for coins also ?|No,I prefer only Notes|**Objective**| 
 |10|What should be the maximum weight of the machine ?|Light enough to handle it easily|**Objective**|
+|11|What should be maximum number of notes to be put in the machine at a time?|Maximum 1 note|**Constraint**|
+|12|How should the machine work?|As the space available is less it should work on electricity|**Objective**|
+|13|What is the time limit to build this machine?|3 months|**Constraint**|
+|14|Do u want a more secure vault?|No,usually i keep it in home so simple lock is enough|**Function**|
 
 
 ## OBJECTIVES 
@@ -20,13 +24,18 @@
 1.The machine should be semi automatic.  
 2.The should be strong,portable and light weight.  
 3.The machine should store notes.  
-4.It should have manual lock.  
+4.It should have manual lock.   
+5.The machine should work on electricity.  
+ 
 
 ## CONSTRAINTS   
 1.Size should be 1 cubic feet.   
-2.Budget is around Rs.3000.  
+2.Budget is around Rs.3000.   
+3.Maximum number of notes to be put in the machine at a time is 1 note.  
+4.Time to build is 3 months.  
 
 ## FUNCTIONS  
 1.The machine should count notes.  
-2.The information is displayed digitally.  
+2.The information is displayed digitally.
+  
 
