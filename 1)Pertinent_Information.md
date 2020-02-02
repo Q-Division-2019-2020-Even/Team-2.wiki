@@ -68,7 +68,8 @@ A banknote counter or bill counter is a device designed primarily to accurately 
 3) https://www.youtube.com/watch?v=1Qx3z6Kf2Nk
 4) https://www.instructables.com/id/How-to-Make-Arduino-Piggy-Bank/
 4) https://www.instructables.com/id/Electronic-Piggy-Bank/
-
+6)https://blog.prototypr.io/prototyping-a-connected-piggy-bank-1d4e507a9a77
+7)https://youtu.be/SPkJTOP8z2o
 ### DIY projects (references)
 
 ### project: 1
