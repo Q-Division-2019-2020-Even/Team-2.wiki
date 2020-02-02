@@ -11,8 +11,7 @@ Before the creation of modern-style banking institutions, people commonly stored
 
 Over time, "pygg" evolved with the English alphabet, turning into "pigge" and, finally, "pig." That explains why potters in 19th century England started making pig-shaped vessels when people asked for pygg banks. It might have been accidental, but the model's been with us ever since. 
 
-The oldest Western find of a money box dates from 2nd century BC Greek colony Priene, Asia Minor, and features the shape of a miniature Greek temple with a slit in the pediment. Money boxes of various forms were also excavated in Pompeii and Herculaneum, and appear quite frequently on late ancient provincial sites, particularly in Roman Britain and along the Rhine.
-          
+ 
  
 _**                 Majapahit terracotta piggy bank**_
 
@@ -50,15 +49,4 @@ The first ever recorded currency-counting machine was invented in 1958 in China,
 A banknote counter or bill counter is a device designed primarily to accurately count a quantity of banknotes. Additionally, a banknote counter may sort banknotes into batches and check for damaged or counterfeit notes.
   
 ![banknote counter](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTXcGtxvahAXZtd9H9Q3JEQA-ItMRQwiRVdCZWOiMdhAklmD2Na)
-
-**History**
-
-The first automatic bill counting machines (or money counting machines) were introduced in the 1920s in the United States and were produced by the Federal Bill Counter Company of Washington, D.C. These machines were designed to increase efficiency in tellers in the Federal Reserve Bank and reduce human error. The machine would stop once a set “batch” of notes was reached allowing a teller to insert a wooden block to keep batches separate.
-
-Modern counting machines use a technology developed by Tokyo Calculating Machine Works of Shinagawa, Tokyo and introduced in 1962. It quickly dominated the market for increased speed and accuracy.
-
-In 1981 computerized friction note counters were introduced in the form of the REI High-Speed machine, which sped up note counting to 72,000 notes per hour and eliminated the need manual sorting and counting completely. This innovative Sorter machine could also sort notes according to their value and remove counterfeit or heavily damaged notes. Many of these features are present in today’s note counting machines, some of which can detect a note's security features (e.g. magnetic ink, ultraviolet ink, magnetic strip, note density etc.) to identify counterfeit and damaged notes.Other extra features that facilitate everyday contact with cash may also be present.
-
-
-
 
