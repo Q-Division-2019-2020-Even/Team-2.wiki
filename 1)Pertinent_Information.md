@@ -71,6 +71,7 @@ A banknote counter or bill counter is a device designed primarily to accurately 
 6)https://blog.prototypr.io/prototyping-a-connected-piggy-bank-1d4e507a9a77
 7)https://youtu.be/SPkJTOP8z2o
 ### DIY projects (references)
+8)https://youtu.be/DmX0FbBLGqk
 
 ### project: 1
  **Components**
