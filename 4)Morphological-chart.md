@@ -3,4 +3,4 @@
 
 
 
-![Slide3](https://user-images.githubusercontent.com/60085163/73739173-be6b5780-476b-11ea-9cfa-efd62aed547b.JPG)
+![Slide3](https://user-images.githubusercontent.com/60085163/73739173-be6b5780-476b-11ea-9cfa-efd62aed547b.JPG) 
