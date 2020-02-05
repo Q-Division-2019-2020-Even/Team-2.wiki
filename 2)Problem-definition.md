@@ -10,7 +10,7 @@
 |5|What is your budget for this machine ?| Around Rs.3000|**Constraints**|
 |6|How should your machine display information ?|Through digital display|**Function**|
 |7|What other features you are expecting ?|The machine should be strong and not very attractive|**Objective**|
-|8|How to want to safeguard your money in machine ?|Through a manual lock and key|**Objective**|
+|8|How do you want to safeguard your money in machine ?|Through a manual lock and key|**Objective**|
 |9|Do you want provision for coins also ?|No,I prefer only Notes|**Objective**| 
 |10|What should be the maximum weight of the machine ?|Light enough to handle it easily|**Objective**|
 |11|What should be maximum number of notes to be put in the machine at a time?|Maximum 1 note|**Constraint**|
