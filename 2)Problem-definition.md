@@ -43,7 +43,7 @@
 5.The machine should detect note.   
 6.Machine should pull the note.   
 7.Drop the note.  
-8.Machine should store the note.
+8.Machine should store the note.   
 9.Machine should sense the note.   
 
 # NOTE COUNTING PIGGY BANK.
