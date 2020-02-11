@@ -1,5 +1,4 @@
-
-![weightage chart](https://user-images.githubusercontent.com/60085229/74266295-138a0900-4d2a-11ea-9fc6-be50cf41c8eb.jpg)
+![Presentation2](https://user-images.githubusercontent.com/60085229/74267597-5e0c8500-4d2c-11ea-9893-d2fe063e9d4b.jpg)
 
 # PUGH CHART
 ![Slide1](https://user-images.githubusercontent.com/60085163/74117484-d153b100-4bdd-11ea-9657-e574d298043d.JPG)
