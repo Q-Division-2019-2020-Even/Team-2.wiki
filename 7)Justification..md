@@ -9,18 +9,18 @@
 
 |DESIGN IDEAL NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-|-|-|-|
-| 03|PORTABLE | |It is not as portable as design 2 because it has many parts which are sensitive to touch and can easily malfunction if not handled with care.|
-| 03|SAFETY| |Same as others.
-| 03|SENSING NOTES| |It has good sensors to detect all notes.|
-| 03|DISPLAY| |It does not have any digital display.|
-| |STORAGE| |Its storage is good ,as it has space to store enough notes.|
+| 03|PORTABLE | 6|It is not as portable as design 2 because it has many parts which are sensitive to touch and can easily malfunction if not handled with care.|
+| 03|SAFETY| 9|Same as others.
+| 03|SENSING NOTES| 9|It has good sensors to detect all notes.|
+| 03|DISPLAY| 5|It does not have any digital display.|
+| |STORAGE| 4|Its storage is good ,as it has space to store enough notes.|
 
 
 |DESIGN IDEAL NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-|-|-|-|
-| 04|PORTABLE| |It is not as portable as design 2 because it has many parts which are sesitive to touch
+| 04|PORTABLE| 6|It is not as portable as design 2 because it has many parts which are sesitive to touch
  and can easily malfunction if not handled with care.|
-| 04|SAFETY| |It is Small and not that secure.|
-| 04|SENSING NOTES| |It is same as others.|
-| 04|DISPLAY| |It has an LCD digital display.|
-| 04|STORAGE| |It has an extra compartment for storing money.| 
+| 04|SAFETY| 9|It is Small and not that secure.|
+| 04|SENSING NOTES| 9|It is same as others.|
+| 04|DISPLAY| 5|It has an LCD digital display.|
+| 04|STORAGE| 4|It has an extra compartment for storing money.| 
