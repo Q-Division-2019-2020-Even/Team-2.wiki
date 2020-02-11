@@ -18,8 +18,7 @@
 
 |DESIGN IDEAL NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-|-|-|-|
-| 04|PORTABLE| **-**|It is not as portable as design 2 because it has many parts which are sesitive to touch
- and can easily malfunction if not handled with care.|
+| 04|PORTABLE| **-**|It is not as portable as design 2 because it has many parts which are sensitive to touch and can easily malfunction if not handled with care.|
 | 04|SAFETY| **-**|It is Small and not that secure.|
 | 04|SENSING NOTES| **0**|It is same as others.|
 | 04|DISPLAY| **+**|It has an LCD digital display.|
