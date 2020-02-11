@@ -1,10 +1,10 @@
 |DESIGN IDEAL NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-|-|-|-|
-| 01|PORTABLE| 6|Design 1 is not more portable than datum because this design has some components which are protruding outside the machine, and hence can be a demerit.|
-| 01|SAFETY | 9|It is more secure than others due to its fully closed structure.|
-| 01|SENSING | 9|It is equal to other designs.|
-| 01|DISPLAY | 5|Display is small and can not display much information.|
-| 01|STORAGE | 4|Good for storage because of having enough capacity.|
+| 01|PORTABLE| +|Design 1 is not more portable than datum because this design has some components which are protruding outside the machine, and hence can be a demerit.|
+| 01|SAFETY | ++|It is more secure than others due to its fully closed structure.|
+| 01|SENSING | 0|It is equal to other designs.|
+| 01|DISPLAY | --|Display is small and can not display much information.|
+| 01|STORAGE | +|Good for storage because of having enough capacity.|
 
 
 |DESIGN IDEAL NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
