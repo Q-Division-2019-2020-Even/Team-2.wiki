@@ -10,7 +10,7 @@
 |DESIGN IDEAL NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-|-|-|-|
 | 03|PORTABLE| **-**|It is not as portable as design 2 because it has many parts which are sensitive to touch and can easily malfunction if not handled with care.|
-| 03|SAFETY| **0**|Same as others.
+| 03|SAFETY| **0**|Same as others.|
 | 03|SENSING NOTES| **++**|It has good sensors to detect all notes.|
 | 03|DISPLAY| **-**|It does not have any digital display.|
 | |STORAGE| **+**|Its storage is good ,as it has space to store enough notes.|
@@ -18,7 +18,7 @@
 
 |DESIGN IDEAL NO.|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |-|-|-|-|
-| 04|PORTABLE| **-**It is not as portable as design 2 because it has many parts which are sesitive to touch
+| 04|PORTABLE| **-**|It is not as portable as design 2 because it has many parts which are sesitive to touch
  and can easily malfunction if not handled with care.|
 | 04|SAFETY| **-**|It is Small and not that secure.|
 | 04|SENSING NOTES| **0**|It is same as others.|
