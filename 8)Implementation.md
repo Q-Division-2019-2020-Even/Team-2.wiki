@@ -1,3 +1,5 @@
+### CIRCUIT DIAGRAM 
+![our circuit](https://user-images.githubusercontent.com/60085229/74954043-80875800-5428-11ea-8362-25c7f3d01d74.png)
 
 
 ## 3D MODEL
@@ -16,5 +18,4 @@
 ![FLOWCHART](https://user-images.githubusercontent.com/60085229/74953582-d5769e80-5427-11ea-9363-bf89518191d6.jpg)
 
 
-### CIRCUIT DIAGRAM 
-![our circuit](https://user-images.githubusercontent.com/60085229/74954043-80875800-5428-11ea-8362-25c7f3d01d74.png)
+
