@@ -10,6 +10,7 @@
 
 ![Slide8](https://user-images.githubusercontent.com/60085163/74949119-4d8e9580-5423-11ea-92ba-6114b3560a71.JPG)
 
+![display](https://user-images.githubusercontent.com/60085229/75840549-88180b00-5df1-11ea-8436-37323d63057e.jpg)
 
 # BILL OF MATERIALS
 ![Bill of materials](https://user-images.githubusercontent.com/60085229/74947118-647fb880-5420-11ea-8b67-ce525e8d5f82.jpg)
