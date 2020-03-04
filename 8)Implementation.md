@@ -4,7 +4,7 @@
 
 ## 3D MODEL
 
-![3D](https://user-images.githubusercontent.com/60085163/74948177-efad7e00-5421-11ea-84f9-af8a5a41ee8e.jpg)
+![Slide1](https://user-images.githubusercontent.com/60085163/75840086-77b36080-5df0-11ea-9e2c-f656a65902b2.JPG)
 
 ![Slide7](https://user-images.githubusercontent.com/60085163/74949117-4bc4d200-5423-11ea-9521-9fcdf27d9bb5.JPG)
 
