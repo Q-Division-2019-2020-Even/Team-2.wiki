@@ -16,6 +16,8 @@
 
 # BILL OF MATERIALS
 ![Bill of materials](https://user-images.githubusercontent.com/60085229/74947118-647fb880-5420-11ea-8b67-ce525e8d5f82.jpg)
+![Bill of materials.pptx](https://github.com/Q-Division-2019-2020-Even/Team-2/files/4284975/Bill.of.materials.pptx)
+
 
 
 ![FLOWCHART](https://user-images.githubusercontent.com/60085229/74953582-d5769e80-5427-11ea-9363-bf89518191d6.jpg)
