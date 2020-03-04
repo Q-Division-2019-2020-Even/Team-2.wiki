@@ -5,11 +5,13 @@
 ## 3D MODEL
 
 ![Slide1](https://user-images.githubusercontent.com/60085163/75840086-77b36080-5df0-11ea-9e2c-f656a65902b2.JPG)
-
+ ## IR SENSOR 
 ![Slide7](https://user-images.githubusercontent.com/60085163/74949117-4bc4d200-5423-11ea-9521-9fcdf27d9bb5.JPG)
-
+##  RGB SENSOR
 ![Slide8](https://user-images.githubusercontent.com/60085163/74949119-4d8e9580-5423-11ea-92ba-6114b3560a71.JPG)
-
+##  ARDUINO BOARD
+![New Microsoft PowerPoint Presentation](https://user-images.githubusercontent.com/60085229/75840793-11c7d880-5df2-11ea-96f8-f30158d24f84.jpg)
+## DISPLAY SCREEN
 ![display](https://user-images.githubusercontent.com/60085229/75840549-88180b00-5df1-11ea-8436-37323d63057e.jpg)
 
 # BILL OF MATERIALS
