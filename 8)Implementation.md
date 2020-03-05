@@ -1,5 +1,3 @@
-### CIRCUIT DIAGRAM 
-![our circuit](https://user-images.githubusercontent.com/60085229/74954043-80875800-5428-11ea-8362-25c7f3d01d74.png)
 
 
 ## 3D MODEL
@@ -17,9 +15,12 @@
 # BILL OF MATERIALS
 ![11](https://user-images.githubusercontent.com/60085229/75844719-e8f91080-5dfc-11ea-9587-ca4442e4273a.jpg)
 
+![FLOW](https://user-images.githubusercontent.com/60085163/75979118-d5859c80-5f05-11ea-946b-352426ce711e.JPG)
 
 
-![FLOWCHART](https://user-images.githubusercontent.com/60085229/74953582-d5769e80-5427-11ea-9363-bf89518191d6.jpg)
+
+### CIRCUIT DIAGRAM 
+![our circuit](https://user-images.githubusercontent.com/60085229/74954043-80875800-5428-11ea-8362-25c7f3d01d74.png)
 
 
 
