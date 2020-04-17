@@ -1,13 +1,13 @@
 Number of motors used in our note counting piggy bank are listed below:-
 
-Total number of motors used are 2:
+The total number of motors used are 2:
 
 |Sl No.|	Kind of motor needed |Position of Motor|
 |-|-|-|
 |1.|	DC motor| 	Inserting note unit|
 |2.|	DC motor|       Inserting note unit|
 
-1] DC Motor: 1 and 2:
+ DC Motor: 1 and 2:
 
 Mass of shaft (m)= 100g = 0.1 kg
 
@@ -33,8 +33,9 @@ Battery capacity = Maximum current consumption * No. of working hours = 300 * 2 
 
 A battery of 12 V is required.
 
-sl No.	Selected motor type	Torque(in kg-cm)	RPM	Current consumption	Voltage required
-1.	DC motor-1	27.5	3.5	300mA	12V
-2.	DC motor-2	27.5	3.5	300mA	12V
+|sl No.|	Selected motor type|	Torque(in kg-cm)|	RPM	|Current consumption|	Voltage required|
+|-|-|-|-|-|-|
+|1.	|DC motor-1	|27.5	|3.5	|300mA	|12V|
+|2.	|DC motor-2	|27.5	|3.5	|300mA	|12V|
 
 
