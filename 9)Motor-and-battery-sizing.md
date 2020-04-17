@@ -1,10 +1,11 @@
-Number of motors used in our Automatic Winding Machine are listed below:-
+Number of motors used in our note counting piggy bank are listed below:-
 
 Total number of motors used are 2:
 
-Sl No.	Kind of motor needed	Position of Motor
-1.	DC motor 	Inserting note unit
-2.	DC motor	Inserting note unit
+|Sl No.|	Kind of motor needed |Position of Motor|
+|-|-|-|
+|1.|	DC motor| 	Inserting note unit|
+|2.|	DC motor|       Inserting note unit|
 
 1] DC Motor: 1 and 2:
 
