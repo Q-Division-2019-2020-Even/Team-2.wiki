@@ -1,8 +1,13 @@
 
 
 ## 3D MODEL
+![Slide1](https://user-images.githubusercontent.com/60085163/79639961-87beae00-81ac-11ea-8e44-e2feec0a0000.JPG)
 
-![Slide1](https://user-images.githubusercontent.com/60085163/75840086-77b36080-5df0-11ea-9e2c-f656a65902b2.JPG)
+![Slide2](https://user-images.githubusercontent.com/60085163/79640001-c7859580-81ac-11ea-8ff4-caf37cd36bd8.JPG)
+
+![Slide3](https://user-images.githubusercontent.com/60085163/79640017-d8cea200-81ac-11ea-9a91-9582a5131c3a.JPG)
+
+
  ## IR SENSOR 
 ![Slide7](https://user-images.githubusercontent.com/60085163/74949117-4bc4d200-5423-11ea-9521-9fcdf27d9bb5.JPG)
 ##  RGB SENSOR
